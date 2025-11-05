@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>هوش مصنوعی</title>
+    <script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>هوش مصنوعی تشخیص تصویر</h1>
+        <p>یک تصویر آپلود کنید تا هوش مصنوعی آن را (GPS و تاریخ و ساعت) مشخصات ذخیره شده بارگذاری کند.</p>
+         <div class="input-area">
+            <input type="file" id="file-input" accept="image/jpeg, image/png">
+            <button id="predict-button">شروع بارگذاری</button>
+         </div>
+
+        <div class="image-area">
+            <img id="image-display" src="" alt="تصویر آپلود شده" style="display: none;">
+        </div>
+
+        <hr>
+
+        <h2>نتایج:</h2>
+
+        <ul id="results-list"></ul>
+
+        <div id="status-message">
+            لطفا یک عکس با فرمت JPEG یا PNG آپلود و دکمه شروع بارگذاری را بزنید.
+        </div>
+    </div>
+
+    <!-- <div class="robot-circle">
+        <img src="./image/img.png" alt="AI Robot" class="robot-avatar">
+        </div> -->
+
+    <script src="./js/main.js"></script>
+</body>
+</html>

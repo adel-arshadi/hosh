@@ -1,0 +1,137 @@
+@font-face {
+    font-family: Shabnam;
+    src: url(../font/shabnam-font-v5.0.1/Shabnam-Light.ttf);
+}
+
+* {
+    font-family: Shabnam;
+}
+
+body {
+    font-family: Shabnam;
+    background-color: #07063b;
+    color: #333;
+    margin: 0;
+    padding: 10px;
+    direction: rtl;
+    text-align: right;
+}
+
+.container {
+    width: 400px;
+    max-width: 450px;
+    width: 90%;
+    margin: 30px auto;
+}
+
+/* .robot-avatar {
+    width: 200px;
+    height: 300px;
+    margin: 30px auto 20px auto;
+    display: block;
+    border-radius: 50%;
+    animation: rotateAndBounce 7s infinite ease-in-out;
+    margin-left: 30px;
+    margin-top: -480px;
+}
+
+@keyframes rotateAndBounce {
+    0% {
+        transform: translateY(0)
+        rotateY(0deg);
+    }
+    25% {
+        transform: translateY(-10px)
+        rotateY(90deg);
+    }
+    50% {
+        transform: translateY(0)
+        rotateY(180deg);
+    }
+    75% {
+        transform: translateY(-10px)
+        rotateY(270deg);
+    }
+    100% {
+        transform: translateY(0)
+        rotateY(360deg);
+    }
+} */
+
+.container {
+    max-width: 888px;
+    margin: 100px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    /* margin-left: 300px; */
+}
+
+h1 {
+    color: #007bff;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+
+input[type="file"], button {
+    padding: 10px 15px;
+    margin: 10px 5px 20px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+button:hover:not(:disabled) {
+    background-color: #218838;
+}
+
+button:disabled {
+    background-color: #90ee90;
+    cursor: not-allowed;
+}
+
+.image-area {
+    margin: 20px 0;
+    text-align: center;
+}
+
+#image-display {
+    max-width: 100%;
+    max-height: 400px;
+    height: auto;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+#status-message {
+    padding: 10px;
+    background-color: #ffeeba;
+    color: rgb(54, 54, 54);
+    border: 1px solid #ffc107;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    display: block;
+}
+
+#predictions-list {
+    list-style: none;
+    padding: 0;
+}
+
+#predictions-list li {
+    background-color: #f8f9fa;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 4px;
+    border-right: 4px solid #007bff;
+    font-weight: bold;
+}
